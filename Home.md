@@ -1,1 +1,0 @@
-Welcome to the Chrome-Last.fm-Scrobbler wiki!
