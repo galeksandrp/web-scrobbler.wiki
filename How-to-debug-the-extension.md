@@ -1,0 +1,14 @@
+In case something goes wrong and the extension is not working as you expect it to do, you will be asked for some logs. Here are steps to get them.
+
+1. Open [chrome://extensions/](chrome://extensions/) and check the **Developer mode** in top right corner.
+
+2. Look for Last.fm extension. There will be a **_generated_background_page.html** link, which you need to click.
+
+3. A popup pops up, in which you switch to **Console**. There are logs from the extension.
+
+Within these logs, you can find a pattern. Every time you navigate to a supported page, responsible connector reports it is activated. The row will be similar to this: `connector YouTube matched for http://www.youtube.com/watch?v=3VvZskrI9S0`.
+From this row on, up to the next "connector matched..." everything is related to the mentioned page.
+
+For example if you are experiencing problems with YouTube, look for a row where YouTube connector matches the url and copy that and ongoing rows to the place you are reporting the problem.
+
+There can also be some red colored rows indicating serious errors. Usualy they are just errors 400 (bad request), which means Last.fm did not validate the track title. Other red rows are most likely very important. Make sure you copy & post them too.
