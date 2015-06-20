@@ -2,7 +2,7 @@ In case something goes wrong and the extension is not working as you expect it t
 
 1. Open [chrome://extensions/](chrome://extensions/) and check the **Developer mode** checkbox on the top right corner.
 
-![](http://i.imgur.com/ScqdZMC.png)
+![](http://i.imgur.com/csfRPRf.png)
 
 2. Look for "Last.fm extension". There will be a **background page** link, which you need to click.
 
