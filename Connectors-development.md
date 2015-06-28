@@ -6,7 +6,7 @@ This is the recommended format which simplifies the whole process to as little a
 
 The code is fairly self documented within the base controller which can be found at `/core/content/connector.js`.
 
-# V1 (legacy)
+## V1 (legacy)
 
 We are in the process of deprecating the v1 scrobbling but this information has been left in for completeness. The legacy communication between the core and connector is like this:
 
