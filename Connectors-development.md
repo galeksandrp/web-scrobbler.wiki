@@ -1,12 +1,14 @@
-Here are some notes about the scrobbler core, which you will need to know to create a new 'connector' (support for a new music website). You don't need knowledge of how Chrome extensions work, but it could help.
+The extension features two different 'connector' formats. These are the components that are constructed for a particular website to talk to the core that analyse webpage that has been loaded (for example a YouTube video) and extract the relevant meta data. You don't need knowledge of how Chrome extensions work, but it could help if you want to dive deeper in to the core. 
 
-The core is responsible for communicating with Last.fm services and interacting with the browser. Connector's job is only to analyze a webpage that has been loaded (for example a Youtube video) and extract an Artist-Track pair. This information is sent to the core, which does the rest.
+## V2
 
-In early versions of the scrobbler the connectors had to validate the information, notify about start of the listening, manage the timer (to know when the song could be scrobbled) and finally ask for scrobbling the track. Since v1.0 this doesn't apply anymore.
+This is the recommended format which simplifies the whole process to as little as a couple of lines (see `/connectors/v2/radionomy.js`). However is extensible enough to allow for more advanced behaviour. 
 
-***
+The code is fairly self documented within the base controller which can be found at `/core/content/connector.js`.
 
-The new communication between the core and connector is like this:
+# V1 (legacy)
+
+We are in the process of deprecating the v1 scrobbling but this information has been left in for completeness. The legacy communication between the core and connector is like this:
 
 1. Connector analyzes the page that has loaded and extracts the song information (e.g. from title element, API,...).
 2. Connector validates the song information via the core request `validate`
@@ -17,6 +19,6 @@ To sum it up - connector only notifies about a song which has started playing. *
 
 Also you must notify the core when the song stops playing unexpectedly - e.g. when the page (tab, window) is closed. This tells the core not to scrobble the song after the timer runs up. You can do this easily by adding a page `unload` handler.
 
-***
+### Footnote 
 
-**You can always inspire in the Youtube connector**, which is done by me, and if you create something useful, send me a pull request ;-) Also don't be afraid to write me, if you don't understand something!
+If you don't understand firstly have a look at the existing V2 connectors (`/connectors/v2`). Alternatively feel free to create a ticket and ask for help, or a PR with your current progress and there will be people willing to help you out!
