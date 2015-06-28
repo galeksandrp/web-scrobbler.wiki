@@ -1,4 +1,4 @@
-The extension features two different 'connector' formats. These are the components that are constructed for a particular website to talk to the core that analyse webpage that has been loaded (for example a YouTube video) and extract the relevant meta data. You don't need knowledge of how Chrome extensions work, but it could help if you want to dive deeper in to the core. 
+The extension features two different 'connector' formats. These are the components that are constructed for a particular website to talk to the core, that analyses the webpage (for example a YouTube video) and extracts the relevant meta data. You don't need knowledge of how Chrome extensions work, but it could help if you want to dive deeper in to the core. 
 
 ## V2
 
