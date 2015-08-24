@@ -16,9 +16,9 @@
  - [ ] need usa proxy
 - [ ] farfrommoscow
  - [x] multiple players
- - [ ] pr
+ - [x] pr
 - [ ] ektoplazm
- - [ ] multiple players
+ - [ ] multiple flash players
 - [ ] mixradio
  - [ ] need usa proxy
 - [ ] deezer
