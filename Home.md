@@ -1,3 +1,12 @@
+- [ ] add connector creating ui
+ - user clicks browserAction
+ - user asked to set play putton in pause state
+ - contentScript injects and replaces onclick actions for all elements
+ - user clicks on artist, track, play button
+ - user asked set play button in play state
+ - page refreshed, contentScript injects and replaces onclick actions for all elements
+ - user clicks on play button again
+ - diff play button states, calculate first common element for artist, track playbutton
 - [ ] beats music web player
  - [ ] need usa proxy
 - [ ] samsung milk
