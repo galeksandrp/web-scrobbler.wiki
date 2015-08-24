@@ -15,7 +15,7 @@
 - [ ] samsung milk
  - [ ] need usa proxy
 - [ ] farfrommoscow
- - [ ] multiple players
+ - [x] multiple players
 - [ ] ektoplazm
  - [ ] multiple players
 - [ ] mixradio
