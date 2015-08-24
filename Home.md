@@ -1,8 +1,23 @@
-- [ ] galeksandrp/web-scrobbler@rmfon
-- [ ] galeksandrp/web-scrobbler@chorus
-- [x] galeksandrp/web-scrobbler@solayo
-- [x] galeksandrp/web-scrobbler@myradio-ua
-- [ ] galeksandrp/web-scrobbler@lyricstraining
-- [x] galeksandrp/web-scrobbler@slashfavorites
-- [x] galeksandrp/web-scrobbler@jolicloud
-- [x] galeksandrp/web-scrobbler@patch-1
+- [ ] ektoplazm
+ - [ ] multiple players
+- [ ] mixradio
+ - [ ] need usa proxy
+- [ ] deezer
+ - [ ] check
+- [ ] youtube
+ - [ ] check
+- [ ] rdio
+ - [ ] check
+- [ ] rmfon
+ - [ ] won't merge
+- [ ] chorus
+ - [x] fixed
+ - [ ] check custom url in settings, remove default localhost host
+- [x] solayo
+- [x] myradio-ua
+- [ ] lyricstraining
+ - [x] fixed
+ - [ ] Fix problem with isPlayed
+- [x] slashfavorites
+- [x] jolicloud
+- [x] patch-1
