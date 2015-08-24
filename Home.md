@@ -1,3 +1,9 @@
+- [ ] beats music web player
+ - [ ] need usa proxy
+- [ ] samsung milk
+ - [ ] need usa proxy
+- [ ] farfrommoscow
+ - [ ] multiple players
 - [ ] ektoplazm
  - [ ] multiple players
 - [ ] mixradio
