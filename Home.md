@@ -16,6 +16,7 @@
  - [ ] need usa proxy
 - [ ] farfrommoscow
  - [x] multiple players
+ - [ ] pr
 - [ ] ektoplazm
  - [ ] multiple players
 - [ ] mixradio
