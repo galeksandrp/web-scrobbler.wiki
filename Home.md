@@ -1,1 +1,8 @@
-Welcome to the web-scrobbler wiki!
+- [ ] galeksandrp/web-scrobbler@rmfon
+- [ ] galeksandrp/web-scrobbler@chorus
+- [x] galeksandrp/web-scrobbler@solayo
+- [x] galeksandrp/web-scrobbler@myradio-ua
+- [ ] galeksandrp/web-scrobbler@lyricstraining
+- [x] galeksandrp/web-scrobbler@slashfavorites
+- [x] galeksandrp/web-scrobbler@jolicloud
+- [x] galeksandrp/web-scrobbler@patch-1
