@@ -27,7 +27,7 @@
 - [ ] rdio
  - [ ] check
 - [ ] rmfon
- - [ ] won't merge
+ - [x] fixed
 - [ ] chorus
  - [x] fixed
  - [ ] check custom url in settings, remove default localhost host
