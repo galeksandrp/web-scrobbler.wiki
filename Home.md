@@ -1,3 +1,6 @@
+- [ ] vevo
+ - [x] need usa proxy
+ - [ ] flash play button, artist & track shown in html & `<title>`
 - [ ] add connector creating ui
  - user clicks browserAction
  - user asked to set play putton in pause state
@@ -19,8 +22,9 @@
  - [x] pr
 - [ ] ektoplazm
  - [ ] multiple flash players
-- [ ] mixradio
- - [ ] need usa proxy
+- [x] mixradio
+ - [x] need usa proxy
+ - [x] no web available
 - [ ] deezer
  - [ ] check
 - [ ] youtube
