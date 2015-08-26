@@ -95,3 +95,12 @@ Very good. But:
 - [ ] https://plus.google.com/+Дима2606
 
 Нужен скроблинг с Москва ФМ и Питер ФМ
+
+- [ ] https://plus.google.com/+WallTearer
+
+Used to scrobble di.fm but now it's not working anymore!
+
+- [ ] https://plus.google.com/102082928443639096518
+
+Doesn't work. played pandora for several songs, last.fm never updated.
+
