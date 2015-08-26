@@ -1,4 +1,4 @@
-- [ ] moskva-piter-fm
+- [x] moskva-piter-fm
  - [x] fix
  - [x] pr
 - [ ] whyd
@@ -9,10 +9,10 @@
  - [ ] flash play button
 - [ ] streamus
  - [ ] check
-- [ ] yandexmusic
+- [x] yandexmusic
  - [x] add local versions
  - [x] pr
-- [ ] yandexradio
+- [x] yandexradio
  - [x] fix artist
  - [x] add local versions
  - [x] pr
@@ -29,7 +29,7 @@
 - [ ] myvideo.de
  - [ ] need de proxy
  - [ ] flash player button
-- [ ] jamendo
+- [x] jamendo
  - [x] fix
  - [x] pr
 - [ ] music.lt
