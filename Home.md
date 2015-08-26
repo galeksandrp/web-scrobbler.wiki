@@ -1,3 +1,9 @@
+- [ ] yandexmusic
+ - [x] add local versions
+ - [x] pr
+- [ ] yandexradio
+ - [x] fix artist
+ - [x] pr
 - [x] getworkdonemusic
  - [x] fix
  - [x] pr
