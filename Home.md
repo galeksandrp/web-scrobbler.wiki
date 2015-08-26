@@ -1,3 +1,11 @@
+- [ ] whyd
+ - [ ] ajax
+- [ ] mymusiccloud
+ - [ ] ajax
+- [ ] dailymotion
+ - [ ] flash play button
+- [ ] streamus
+ - [ ] check
 - [ ] yandexmusic
  - [x] add local versions
  - [x] pr
