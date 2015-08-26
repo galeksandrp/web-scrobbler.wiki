@@ -1,3 +1,6 @@
+- [ ] moskva-piter-fm
+ - [x] fix
+ - [x] pr
 - [ ] whyd
  - [ ] ajax
 - [ ] mymusiccloud
