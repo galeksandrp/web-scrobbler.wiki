@@ -1,3 +1,18 @@
+- [ ] bandzone.cz
+ - [x] miniplayer
+ - [x] player
+- [ ] ampya
+ - [ ] ajax
+- [ ] superplayer.fm
+ - [ ] ajax
+- [ ] myvideo.de
+ - [ ] need de proxy
+ - [ ] flash player button
+- [ ] jamendo
+ - [x] fix
+ - [x] pr
+- [ ] music.lt
+ - [ ] need lt proxy
 - [ ] vevo
  - [x] need usa proxy
  - [ ] flash play button, artist & track shown in html & `<title>`
