@@ -1,26 +1,26 @@
 - Abacast
-- [x] AccuJazz
+- [x] [AccuJazz (#741)](https://github.com/david-sabata/web-scrobbler/pull/741)
 - AccuRadio
 - Amazon Cloud Player
 - Bandcamp
-- [x] Earbits
+- [x] [Earbits (#741)](https://github.com/david-sabata/web-scrobbler/pull/741)
 - Focus@Will
 - Google Play
 - Groove Music
 - Hoopla
 - Jango
 - Pandora
-- [x] Player.fm
+- [x] [Player.fm (#742)](https://github.com/david-sabata/web-scrobbler/pull/742)
 - plug.dj
 - [ ] Relevant Magazine
 - Rhapsody
-- [x] SNDTST
+- [x] [SNDTST (#743)](https://github.com/david-sabata/web-scrobbler/pull/743)
 - SomaFM
 - Songza
 - SoundCloud
-- [x] The Drop
-- [x] This Is My Jam
+- [x] [The Drop (#744)](https://github.com/david-sabata/web-scrobbler/pull/744)
+- [x] [This Is My Jam (#745)](https://github.com/david-sabata/web-scrobbler/pull/745)
 - Tidal
 - VK
-- [x] wonder.fm
+- [x] [wonder.fm (#746)](https://github.com/david-sabata/web-scrobbler/pull/746)
 - YouTube
