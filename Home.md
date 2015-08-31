@@ -1,10 +1,10 @@
 - [x] moskva-piter-fm
  - [x] fix
  - [x] pr
-- [ ] whyd
- - [ ] ajax
-- [ ] mymusiccloud
- - [ ] ajax
+- [x] whyd
+ - [x] ajax
+- [x] mymusiccloud
+ - [x] ajax
 - [ ] dailymotion
  - [ ] flash play button
 - [ ] streamus
