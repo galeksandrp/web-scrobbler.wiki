@@ -1,3 +1,5 @@
+- [ ] received empty state - resetting
+ - [ ] fix return true/false
 - [x] moskva-piter-fm
  - [x] fix
  - [x] pr
