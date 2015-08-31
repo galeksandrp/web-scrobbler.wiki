@@ -1,10 +1,12 @@
 - [x] moskva-piter-fm
  - [x] fix
  - [x] pr
-- [x] whyd
+- [ ] whyd
  - [x] ajax
-- [x] mymusiccloud
+ - [x] pr
+- [ ] mymusiccloud
  - [x] ajax
+ - [x] pr
 - [ ] dailymotion
  - [ ] flash play button
 - [ ] streamus
@@ -22,6 +24,7 @@
 - [ ] bandzone.cz
  - [x] miniplayer
  - [x] player
+ - [x] pr
 - [ ] ampya
  - [ ] ajax
 - [ ] superplayer.fm
@@ -61,12 +64,6 @@
 - [x] mixradio
  - [x] need usa proxy
  - [x] no web available
-- [ ] deezer
- - [ ] check
-- [ ] youtube
- - [ ] check
-- [ ] rdio
- - [ ] check
 - [ ] rmfon
  - [x] fixed
 - [ ] chorus
