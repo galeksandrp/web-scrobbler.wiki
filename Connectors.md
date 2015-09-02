@@ -1,0 +1,9 @@
+- [ ] Check multiple artist
+- [ ] Check received empty state - resetting
+ - [ ] fix return true/false
+- [ ] Check www
+- [ ] Check album
+- [ ] Check current time
+- [ ] Check art
+- [ ] Check duration
+- [ ] Check uniqueid
