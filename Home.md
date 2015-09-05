@@ -55,8 +55,6 @@
  - contentScript injects and replaces onclick actions for all elements
  - user clicks on play button again
  - diff play button states, calculate first common element for artist, track playbutton
-- [ ] beats music web player
- - [ ] need usa proxy
 - [ ] samsung milk
  - [ ] need usa proxy
 - [ ] farfrommoscow
