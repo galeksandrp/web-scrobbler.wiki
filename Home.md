@@ -1,3 +1,13 @@
+- [ ] radio.com [#502](https://github.com/david-sabata/web-scrobbler/issues/502)
+ - [x] fix
+ - [x] pr
+- [ ] sky.fm [#492](https://github.com/david-sabata/web-scrobbler/issues/492)
+ - [x] fix
+ - [x] pr
+- [ ] musicchoice
+ - [ ] account
+- [ ] npr [#256](https://github.com/david-sabata/web-scrobbler/issues/256)
+ - [ ] fix
 - [ ] trance.fm
  - [ ] flash play button
 - [x] moskva-piter-fm
@@ -27,19 +37,19 @@
  - [x] miniplayer
  - [x] player
  - [x] pr
-- [ ] ampya
+- [ ] ampya [#257](https://github.com/david-sabata/web-scrobbler/issues/257)
  - [x] ajax
  - [x] pr
 - [ ] superplayer.fm
  - [x] ajax
  - [x] pr
-- [ ] myvideo.de
+- [ ] myvideo.de [#257](https://github.com/david-sabata/web-scrobbler/issues/257)
  - [ ] need de proxy
  - [ ] flash player button
 - [x] jamendo
  - [x] fix
  - [x] pr
-- [ ] music.lt
+- [ ] music.lt [#105](https://github.com/david-sabata/web-scrobbler/issues/105)
  - [x] need lt proxy
  - [x] uses youtube embed
 - [ ] vevo
