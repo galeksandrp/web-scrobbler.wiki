@@ -30,7 +30,7 @@
 - [ ] ampya
  - [ ] ajax
 - [ ] superplayer.fm
- - [ ] ajax
+ - [x] ajax
 - [ ] myvideo.de
  - [ ] need de proxy
  - [ ] flash player button
@@ -71,7 +71,7 @@
  - [x] fixed
 - [ ] chorus
  - [x] fixed
- - [ ] check custom url in settings, remove default localhost host
+ - [x] check custom url in settings, remove default localhost host
 - [x] solayo
 - [x] myradio-ua
 - [ ] lyricstraining
