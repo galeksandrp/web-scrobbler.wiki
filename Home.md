@@ -7,7 +7,7 @@
 - [ ] musicchoice
  - [ ] account
 - [ ] npr [#256](https://github.com/david-sabata/web-scrobbler/issues/256)
- - [ ] fix
+ - [ ] flash play button
 - [ ] trance.fm
  - [ ] flash play button
 - [x] moskva-piter-fm
