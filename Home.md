@@ -28,9 +28,11 @@
  - [x] player
  - [x] pr
 - [ ] ampya
- - [ ] ajax
+ - [x] ajax
+ - [x] pr
 - [ ] superplayer.fm
  - [x] ajax
+ - [x] pr
 - [ ] myvideo.de
  - [ ] need de proxy
  - [ ] flash player button
@@ -67,9 +69,11 @@
  - [x] no web available
 - [ ] rmfon
  - [x] fixed
+ - [x] pr
 - [ ] chorus
  - [x] fixed
  - [x] check custom url in settings, remove default localhost host
+ - [x] pr
 - [x] solayo
 - [x] myradio-ua
 - [ ] lyricstraining
