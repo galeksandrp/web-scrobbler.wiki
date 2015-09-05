@@ -1,3 +1,5 @@
+- [ ] trance.fm
+ - [ ] flash play button
 - [x] moskva-piter-fm
  - [x] fix
  - [x] pr
