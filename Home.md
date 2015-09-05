@@ -38,7 +38,8 @@
  - [x] fix
  - [x] pr
 - [ ] music.lt
- - [ ] need lt proxy
+ - [x] need lt proxy
+ - [x] uses youtube embed
 - [ ] vevo
  - [x] need usa proxy
  - [ ] flash play button, artist & track shown in html & `<title>`
