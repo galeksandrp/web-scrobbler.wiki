@@ -1,5 +1,5 @@
 - Abacast
-- [x] [AccuJazz (#741)](https://github.com/david-sabata/web-scrobbler/pull/741)
+- [x] [AccuJazz (#736)](https://github.com/david-sabata/web-scrobbler/pull/736)
 - AccuRadio
 - Amazon Cloud Player
 - Bandcamp
