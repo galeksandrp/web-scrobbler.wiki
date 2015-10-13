@@ -1,7 +1,7 @@
-- [ ] radio.com [#502](https://github.com/david-sabata/web-scrobbler/issues/502)
+- [x] radio.com [#502](https://github.com/david-sabata/web-scrobbler/issues/502)
  - [x] fix
  - [x] pr
-- [ ] sky.fm [#492](https://github.com/david-sabata/web-scrobbler/issues/492)
+- [x] sky.fm [#492](https://github.com/david-sabata/web-scrobbler/issues/492)
  - [x] fix
  - [x] pr
 - [ ] musicchoice
@@ -13,10 +13,10 @@
 - [x] moskva-piter-fm
  - [x] fix
  - [x] pr
-- [ ] whyd
+- [x] whyd [#324](https://github.com/david-sabata/web-scrobbler/issues/324)
  - [x] ajax
  - [x] pr
-- [ ] mymusiccloud
+- [x] mymusiccloud [#417](https://github.com/david-sabata/web-scrobbler/issues/417)
  - [x] ajax
  - [x] pr
 - [ ] dailymotion
@@ -33,14 +33,14 @@
 - [x] getworkdonemusic
  - [x] fix
  - [x] pr
-- [ ] bandzone.cz
+- [x] bandzone.cz [#290](https://github.com/david-sabata/web-scrobbler/issues/290)
  - [x] miniplayer
  - [x] player
  - [x] pr
-- [ ] ampya [#257](https://github.com/david-sabata/web-scrobbler/issues/257)
+- [x] ampya [#257](https://github.com/david-sabata/web-scrobbler/issues/257)
  - [x] ajax
  - [x] pr
-- [ ] superplayer.fm
+- [x] superplayer.fm [#716](https://github.com/david-sabata/web-scrobbler/issues/716)
  - [x] ajax
  - [x] pr
 - [ ] myvideo.de [#257](https://github.com/david-sabata/web-scrobbler/issues/257)
@@ -69,7 +69,7 @@
  - diff play button states, calculate first common element for artist, track playbutton
 - [ ] samsung milk
  - [ ] need usa proxy
-- [ ] farfrommoscow
+- [ ] farfrommoscow [#547](https://github.com/david-sabata/web-scrobbler/issues/547)
  - [x] multiple players
  - [x] pr
 - [ ] ektoplazm
@@ -77,10 +77,10 @@
 - [x] mixradio
  - [x] need usa proxy
  - [x] no web available
-- [ ] rmfon
+- [x] rmfon [#508](https://github.com/david-sabata/web-scrobbler/pull/508)
  - [x] fixed
  - [x] pr
-- [ ] chorus
+- [x] chorus [#636](https://github.com/david-sabata/web-scrobbler/issues/636)
  - [x] fixed
  - [x] check custom url in settings, remove default localhost host
  - [x] pr
